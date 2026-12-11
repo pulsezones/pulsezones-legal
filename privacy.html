@@ -142,7 +142,7 @@
 <li>дату рождения, максимальный пульс, пульс в покое, выбранный метод расчёта зон и последний выбранный режим тренировки, если пользователь ввёл эти сведения;</li>
 <li>Bluetooth-имя, технический адрес и уровень заряда подключённого датчика, если датчик предоставляет эти сведения;</li>
 <li>язык, настройки приложения и техническое состояние, необходимое для восстановления незавершённой тренировки.</li>
-<li>диагностические сведения о сбоях и ошибках для Firebase Crashlytics: стек вызовов, версия приложения, модель и версия Android, состояние приложения и технический идентификатор установки. PulseZones не добавляет в отчёты значения пульса, записи тренировок или сна.</li>
+<li>диагностические сведения о сбоях и ошибках для Firebase Crashlytics: стек вызовов, версия приложения, модель и версия Android, состояние приложения и технический идентификатор установки. PulseZones не добавляет в отчёты значения пульса, записи тренировок или сна. Если Android блокирует запуск сервиса пульсометра, диагностический отчёт может включать модель подключённого датчика пульса или датчика, к которому приложение пыталось подключиться, если модель распознана. Эта информация используется для диагностики проблем с подключением и совместимостью. Полное имя датчика Bluetooth, его MAC-адрес и серийный номер в отчёт не включаются.</li>
 </ul>
 <p>PulseZones не запрашивает имя пользователя, номер телефона, адрес электронной почты, контакты, фотографии, микрофон, камеру или рекламный идентификатор. Точная геолокация запрашивается только при запуске тренировок с записью маршрута — &#171;Бег&#187;, &#171;Велосипед&#187;, &#171;Хайкинг&#187; и &#171;Демо&#187; — для записи маршрута и расчёта дистанции. Приложение не использует Bluetooth для определения местоположения.</p>
 <h2>3. Цели обработки</h2>
@@ -221,7 +221,7 @@
 <li>date of birth, maximum heart rate, resting heart rate, selected zone-calculation method, and the most recently selected workout mode when entered by the user;</li>
 <li>the Bluetooth name, technical address, and battery level of a connected sensor when supplied by the sensor;</li>
 <li>language, application settings, and technical state required to restore an unfinished workout.</li>
-<li>diagnostic crash and error information for Firebase Crashlytics, such as stack traces, app version, device model and Android version, application state, and a technical installation identifier. PulseZones does not add heart-rate readings or workout or sleep records to these reports.</li>
+<li>diagnostic crash and error information for Firebase Crashlytics, such as stack traces, app version, device model and Android version, application state, and a technical installation identifier. PulseZones does not add heart-rate readings or workout or sleep records to these reports. If Android blocks the heart-rate service from starting, the diagnostic report may include the recognized model of the connected heart-rate sensor or the sensor the app was trying to connect to. We use this information to troubleshoot connection and compatibility issues. The report does not include the sensor’s full Bluetooth name, MAC address, or serial number.</li>
 </ul>
 <p>PulseZones does not request the user&#39;s name, phone number, email address, contacts, photos, microphone, camera, or advertising identifier. Precise location is requested only when starting a route-recording workout—Running, Cycling, Hiking, or Demo—to record the route and calculate distance. Bluetooth is not used to determine the user&#39;s location.</p>
 <h2>3. Purposes of processing</h2>
